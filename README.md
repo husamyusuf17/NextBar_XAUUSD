@@ -66,9 +66,8 @@ NextBar_XAUUSD/
 │   ├── requirements.txt
 │   ├── .streamlit/config.toml    #   theme
 │   ├── gru_model.keras           #   trained GRU (makes the signal)
-│   ├── nextbar_model.pkl         #   trained K-Means + family statistics + settings
-│   ├── models_record.csv         #   CNN/LSTM/GRU results for 2024, 2025 and 2026
-│   └── ...                       #   older-format files the app can fall back to
+│   ├── nextbar_model.pkl         #   trained K-Means + settings
+│   └── models_record.csv         #   CNN/LSTM/GRU results for 2024, 2025 and 2026
 ├── Slides/                       # final presentation (PDF, PowerPoint, HTML)
 ├── Data/                         # put the HistData CSV files here (see Data/README.md)
 └── Start_NextBar.bat             # Windows: double-click to install the packages and start the app
@@ -78,10 +77,10 @@ NextBar_XAUUSD/
 
 **Online:** open https://nextbar-xauusd.streamlit.app. It downloads the latest gold candles from Yahoo Finance and refreshes every minute.
 
-- The top card shows the **GRU signal** (BUY, SELL or WAIT) for the next 5 candles, its probability and its track record.
-- **Live chart:** recent candles with the GRU's past trades of the last 120 days (one trade at a time).
+- The top card shows the **GRU signal** (BUY, SELL or WAIT) for the next 5 candles and its probability of BUY.
+- **Live chart:** recent candles with the GRU's trades of the last 120 days (one trade at a time).
 - **The shape:** the current 6-candle shape next to the centre of its K-Means family.
-- **Track record:** CNN, LSTM and GRU on 2024, 2025 and 2026, compared with a random trade.
+- **Track record:** CNN, LSTM and GRU on 2024, 2025 and 2026: their edge over a random trade.
 - **How it works:** the steps behind the signal and its honest limits.
 
 **On your computer** (Python 3.11 or 3.12):
@@ -99,8 +98,8 @@ Then open http://localhost:8501. On Windows you can instead double-click `Start_
 
 1. Download the data into `Data/XAUUSD/` (see [Data/README.md](Data/README.md)).
 2. Install the notebook packages: `pip install pandas numpy matplotlib scipy scikit-learn tensorflow keras joblib yfinance`
-3. Open `NextBar_XAUUSD_Family.ipynb` from the repository root and run all cells. It saves the trained models into `App/`
-   (and a spare copy into `Model/`), so the app uses them straight away. Seeds are fixed, so results should match closely.
+3. Open `NextBar_XAUUSD_Family.ipynb` from the repository root and run all cells. It saves the trained models into `App/`,
+   so the app uses them straight away. Seeds are fixed, so results should match closely.
 
 ## Tools
 
