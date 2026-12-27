@@ -77,10 +77,10 @@ NextBar_XAUUSD/
 
 **Online:** open https://nextbar-xauusd.streamlit.app. It downloads the latest gold candles from Yahoo Finance and refreshes every minute.
 
-- The top card shows the **GRU signal** (BUY, SELL or WAIT) for the next 5 candles and its probability of BUY.
+- The top card shows the **GRU signal** (BUY, SELL or WAIT) for the next 5 candles, its probability and its track record.
 - **Live chart:** recent candles with the GRU's trades of the last 120 days (one trade at a time).
 - **The shape:** the current 6-candle shape next to the centre of its K-Means family.
-- **Track record:** CNN, LSTM and GRU on 2024, 2025 and 2026: their edge over a random trade.
+- **Track record:** CNN, LSTM and GRU on 2024, 2025 and 2026, compared with a random trade.
 - **How it works:** the steps behind the signal and its honest limits.
 
 **On your computer** (Python 3.11 or 3.12):
