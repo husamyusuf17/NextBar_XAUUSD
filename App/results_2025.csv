@@ -1,0 +1,4 @@
+model,trades,win_rate
+CNN (confident 20%),275,0.5563636363636364
+LSTM (confident 20%),320,0.58125
+GRU (confident 20%),239,0.6317991631799164
